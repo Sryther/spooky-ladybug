@@ -1,4 +1,4 @@
-# 🎃 Spooky Ladybug — le photomaton d'Halloween
+# 🎃 Spooky Ladybug - le photomaton d'Halloween
 
 Une mini-application web pour la soirée d'Halloween de l'association
 **[Cox Animation](https://www.cox-anim.fr)**. Les parents prennent leur petit
